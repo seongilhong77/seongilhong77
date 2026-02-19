@@ -1,4 +1,5 @@
 ## Hi there 👋
+I AM A M.J!
 
 <!--
 **seongilhong77/seongilhong77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
